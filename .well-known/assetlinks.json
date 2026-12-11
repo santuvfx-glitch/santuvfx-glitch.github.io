@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.happytap.colorsort",
+      "sha256_cert_fingerprints": [
+        "5E:F7:DE:62:2C:EB:50:B7:E9:CE:11:97:F6:1F:AA:B1:7E:A0:24:2E:86:E7:F2:0E:B4:BF:26:A6:16:68:83:64"
+      ]
+    }
+  }
+]
