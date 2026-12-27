@@ -5,6 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.happytap.colorsort",
       "sha256_cert_fingerprints": [
+        "4E:85:57:78:6C:2B:3A:14:01:EF:4A:24:FB:AB:8C:08:95:1A:3B:A7:5E:03:AD:02:08:FE:13:84:38:F8:91:D7",
+        "69:EA:E1:FE:2F:96:E5:DE:B5:32:0D:AA:E8:2B:09:3E:DF:0F:2C:D8:51:95:95:2F:06:2F:DE:5A:2F:D7:ED:71",
         "5E:F7:DE:62:2C:EB:50:B7:E9:CE:11:97:F6:1F:AA:B1:7E:A0:24:2E:86:E7:F2:0E:B4:BF:26:A6:16:68:83:64"
       ]
     }
